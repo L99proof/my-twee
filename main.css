@@ -12,6 +12,7 @@ body{
     justify-content: center;
     align-items: center;
 }
+
 #twee{
     position: relative;
     width: fit-content;
@@ -25,9 +26,11 @@ body{
     max-width: 80vw;
     height: auto;
 }
+
 #twee.placing {
     outline: 3px dashed rgb(143, 9, 9);
 }
+
 button {
     padding: 10px;
     border-radius: 100px;
@@ -37,10 +40,12 @@ button {
     border-color: rgb(0, 69, 129);
     color: aliceblue;
 }
+
 .outline {
     background-color: black;
     border-color: white;
 }
+
 .gift {
     position: absolute;
     width: 10%;
@@ -54,9 +59,53 @@ button {
 #tree.placing .gift {
     pointer-events: none;
 }
+
 textarea {
     display: block;
 }
+
 #nameInput{
     display: block;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-style: dashed;
+    border-color: green;
+    background: black;
+}
+#count {
+    background-color: aqua;
+    border: 5px;
+    border-color: aqua;
+    border-style: solid;
+}
+header{
+    border-color: black;
+    border: 5px;
+    border-style:solid ;
+    text-align: center;
+    margin: 0px;
+    width: 100vw;
+    background-color: salmon;
 }
