@@ -37,6 +37,10 @@ button {
     border-color: rgb(0, 69, 129);
     color: aliceblue;
 }
+.outline {
+    background-color: black;
+    border-color: white;
+}
 .gift {
     position: absolute;
     width: 10%;
@@ -49,4 +53,10 @@ button {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+textarea {
+    display: block;
+}
+#nameInput{
+    display: block;
 }
